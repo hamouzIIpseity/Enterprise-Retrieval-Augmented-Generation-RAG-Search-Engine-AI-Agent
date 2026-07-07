@@ -1,0 +1,12 @@
+# 1. Local Environments 
+.conda/
+
+# 2. Local IDE Settings 
+.vscode/
+
+# 3. Data files 
+data/
+
+# 4. Python runtime artifacts
+__pycache__/
+*.pyc

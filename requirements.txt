@@ -1,0 +1,33 @@
+# --- Ingestion & Parsing ---
+requests
+unstructured[pdf]
+pdfminer.six
+pillow
+pytesseract
+
+# --- LangChain & RAG ---
+langchain
+langchain-community
+langchain-openai
+langchain-qdrant
+qdrant-client
+rank-bm25          # pour l'Hybrid Search (sparse retrieval)
+cohere             # pour le reranking
+
+# --- Embeddings locaux ---
+sentence-transformers
+torch
+
+# --- LLM Router ---
+scikit-learn
+pandas
+numpy
+joblib
+
+# --- Évaluation ---
+ragas
+datasets
+
+# --- Utils ---
+python-dotenv
+tqdm
