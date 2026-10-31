@@ -10,3 +10,6 @@ data/
 # 4. Python runtime artifacts
 __pycache__/
 *.pyc
+
+.env
+*.key

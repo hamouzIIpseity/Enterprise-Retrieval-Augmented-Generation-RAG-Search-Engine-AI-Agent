@@ -1,9 +1,10 @@
 # --- Ingestion & Parsing ---
 requests
-unstructured[pdf]
+unstructured[pdf,docx]
 pdfminer.six
 pillow
 pytesseract
+beautifulsoup4
 
 # --- LangChain & RAG ---
 langchain
@@ -12,6 +13,7 @@ langchain-openai
 langchain-qdrant
 qdrant-client
 rank-bm25          # pour l'Hybrid Search (sparse retrieval)
+nltk               # stemming pour BM25 (singulier/pluriel, etc.)
 cohere             # pour le reranking
 
 # --- Embeddings locaux ---
@@ -23,6 +25,13 @@ scikit-learn
 pandas
 numpy
 joblib
+
+# --- LLM local ---
+ollama
+openai   # optionnel : utilisé seulement si OPENAI_API_KEY est configurée
+
+# --- Interface ---
+streamlit
 
 # --- Évaluation ---
 ragas
